@@ -1,7 +1,7 @@
 # Howto
-## add a StaticBody2D with collisionPolygon
+## create tile with a StaticBody2D and collisionPolygon
 ![](https://gifyu.com/images/set_collision_polygon5d645.gif)
-## add NavigationPolygon with or without polygon from collision
-![](https://gifyu.com/images/set_navigation.gif)
+## create multiple tiles with Collision, Navigation and LightOccluder nodes
+![](https://gifyu.com/images/multicreate.gif)
 ## multi select tiles
-![](https://gifyu.com/images/multiselect_.gif)
+![](https://gifyu.com/images/multiselect_ede64.gif)
